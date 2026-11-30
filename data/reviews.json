@@ -504,13 +504,121 @@
     },
     "pricePaid": 0,
     "currency": "MXN",
-    "price": 3,
+    "price": 10,
+    "pour": 8,
+    "venue": 10,
+    "review": "",
+    "wouldReturn": true
+  }
+  },
+  {
+  "name": "Mythos",
+  "brewery": "Olympic Brewery (Carlsberg Group)",
+  "style": "Lager",
+  "location": "Hersonissos",
+  "country": "Greece",
+  "score": 8,
+  "buyAgain": true,
+  "review": "Crisp, golden, and ice-cold—an ideal Greek lager for a sunny afternoon in Crete. Light and refreshing with a clean finish that goes down effortlessly by the pool.",
+  "image": "assets/20241014_224237.jpg",
+  "alt": "Pint of Mythos at Royal & Imperial Belvedere Resort Hersonissos.",
+  "venue": {
+    "name": "Royal & Imperial Belvedere Resort",
+    "location": "Hersonissos",
+    "coordinates": {
+      "lat": 35.30669,
+      "lng": 25.40395
+    },
+    "pricePaid": 0,
+    "currency": "EUR",
+    "price": 10,
     "pour": 8,
     "venue": 6,
     "review": "",
     "wouldReturn": true
   }
-  } ,
+  },
+  {
+  "name": "Alfa",
+  "brewery": "Athenian Brewery (Heineken)",
+  "style": "Lager",
+  "location": "Moraitika",
+  "country": "Greece",
+  "score": 8,
+  "buyAgain": true,
+  "review": "Crisp, golden, and ice-cold—an ideal Greek lager for a sunny afternoon in Corfu. Smooth and refreshing with a clean finish that goes down effortlessly by the beach.",
+  "image": "assets/20251020_184631.jpg",
+  "alt": "Pint of Alfa at Canvas by Mitsis Messonghi Moraitika.",
+  "venue": {
+    "name": "Canvas by Mitsis Messonghi",
+    "location": "Moraitika",
+    "coordinates": {
+      "lat": 39.48051,
+      "lng": 19.93159
+    },
+    "pricePaid": 0,
+    "currency": "EUR",
+    "price": 10,
+    "pour": 8,
+    "venue": 5,
+    "review": "",
+    "wouldReturn": true
+  }
+  },
+    {
+  "name": "Efes Pilsen",
+  "brewery": "Anadolu Efes",
+  "style": "Lager",
+  "location": "Didim",
+  "country": "Turkey",
+  "score": 8,
+  "buyAgain": true,
+  "review": "Crisp, golden, and ice-cold—an ideal Turkish lager for a sunny afternoon on the Aegean coast. Light and refreshing with a clean, slightly malty finish that goes down effortlessly by the pool.",
+  "image": "assets/20240426_101647.jpg",
+  "alt": "Pint of Efes Pilsen at Maxeria Blue Didyma Hotel Didim.",
+  "venue": {
+    "name": "Maxeria Blue Didyma Hotel",
+    "location": "Didim",
+    "coordinates": {
+      "lat": 37.39864,
+      "lng": 27.39418
+    },
+    "pricePaid": 0,
+    "currency": "TRY",
+    "price": 10,
+    "pour": 8,
+    "venue": 9,
+    "review": "",
+    "wouldReturn": true
+  }
+},
+    {
+  "name": "Efes Pilsen",
+  "brewery": "Anadolu Efes",
+  "style": "Lager",
+  "location": "Didim",
+  "country": "Turkey",
+  "score": 8,
+  "buyAgain": true,
+  "review": "Crisp, golden, and ice-cold—nothing beats a Turkish pilsner right by the Aegean Sea. Light and refreshing with a clean finish that goes down effortlessly on the beach.",
+  "image": "assets/20240430_100304.jpg",
+  "alt": "Pint of Efes Pilsen at Beach Bar Maxeria Blue Didyma Hotel Didim.",
+  "venue": {
+    "name": "Beach Bar Maxeria Blue Didyma Hotel",
+    "location": "Didim",
+    "coordinates": {
+      "lat": 37.39798,
+      "lng": 27.39412
+    },
+    "pricePaid": 0,
+    "currency": "TRY",
+    "price": 10,
+    "pour": 8,
+    "venue": 9,
+    "review": "",
+    "wouldReturn": true
+  }
+},
   {
     "name": "All Day Long",
     "brewery": "",
