@@ -484,6 +484,33 @@
       "wouldReturn": true
     }
   },
+    {
+  "name": "Dos Equis",
+  "brewery": "Heineken México",
+  "style": "Lager",
+  "location": "Playa del Carmen",
+  "country": "Mexico",
+  "score": 8,
+  "buyAgain": true,
+  "review": "Crisp, light, and ice-cold—an ideal Mexican lager for a warm afternoon in Playa del Carmen. Easy-drinking with a clean, slightly malty finish that goes down effortlessly by the pool.",
+  "image": "assets/20250603_130632.jpg",
+  "alt": "Dos Equis at Hotel Riu Tequila Playa del Carmen.",
+  "venue": {
+    "name": "Hotel Riu Tequila",
+    "location": "Playa del Carmen",
+    "coordinates": {
+      "lat": 20.60787,
+      "lng": -87.09319
+    },
+    "pricePaid": 0,
+    "currency": "MXN",
+    "price": 3,
+    "pour": 8,
+    "venue": 6,
+    "review": "",
+    "wouldReturn": true
+  }
+  } ,
   {
     "name": "All Day Long",
     "brewery": "",
