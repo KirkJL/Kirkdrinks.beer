@@ -1,5 +1,59 @@
 [ 
     {
+"name": "Cinder",
+"brewery": "Siren",
+"style": "Stout",
+"location": "Chelmsford",
+"country": "United Kingdom",
+"score":8,
+"buyAgain": true,
+"review": "Cinder by Siren Craft Brew is a decadent, 8.4% charred imperial stout brewed in collaboration with Chicago's Revolution Brewing. Packed with fairground notes of toasted marshmallow, burnt sugar, and rich muscovado, its boozy sweetness is balanced by a warm, smoky edge from charred oak.",
+"image": "assets/20261103_173254.jpgassets/20261208_173442.jpg",
+"alt": "Pint of 8.4% Siren Cinder Stout.",
+"venue": {
+"name": "The Ale House",
+"location": "Chelmsford",
+"coordinates": {
+"lat": 51.736076,
+"lng": 0.467488
+},
+"pricePaid": 13.30,
+"currency": "GBP",
+"price": 1,
+"pour": 8,
+"venue": 8,
+"review": "",
+"wouldReturn": true
+}
+},{
+"name": "Abbotts Ale",
+"brewery": "Siren",
+"style": "Old Ale",
+"location": "Chelmsford",
+"country": "United Kingdom",
+"score":5,
+"buyAgain": true,
+"review": "Packed with rich, biscuity malt, toffee, and subtle fruitcake notes, its warming sweetness is neatly balanced by a gentle, earthy hop bitterness on the finish.",
+"image": "assets/20261103_173254.jpgassets/20261206_134729.jpg",
+"alt": "Pint of Abbotts Ale, classic drink.",
+"venue": {
+"name": "Pen & Parchment",
+"location": "Stratford-Upon-Avon",
+"coordinates": {
+"lat": 52.192793,
+"lng": -1.702972
+},
+"pricePaid": 5.8,
+"currency": "GBP",
+"price": 4,
+"pour": 4,
+"venue": 5,
+"review": "",
+"wouldReturn": true
+}
+}
+
+,{
     "name": "Unbarred Casual IPA",
     "brewery": "UnBarred Brewery",
     "style": "Lager",
